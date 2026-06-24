@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry Juviii ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff9ecf,#ff6fa5);
+color:white;
+text-align:center;
+overflow-x:hidden;
+min-height:100vh;
+}
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-1;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:1;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+.container{
+padding:30px 20px;
+max-width:900px;
+margin:auto;
+}
+
+h1{
+font-size:60px;
+margin-top:30px;
+text-shadow:0 0 20px white;
+}
+
+.subtitle{
+font-size:28px;
+margin-top:15px;
+}
+
+.memory-card{
+background:rgba(255,255,255,0.15);
+border:2px solid #ff4da6;
+padding:25px;
+border-radius:20px;
+margin:20px auto;
+max-width:600px;
+backdrop-filter:blur(10px);
+}
+
+.memory-card h3{
+margin-bottom:10px;
+}
+
+.letter{
+margin-top:30px;
+background:rgba(255,255,255,0.15);
+padding:25px;
+border-radius:20px;
+line-height:1.8;
+font-size:22px;
+backdrop-filter:blur(10px);
+}
+
+.buttons{
+margin-top:40px;
+position:relative;
+height:180px;
+}
+
+button{
+padding:15px 35px;
+font-size:22px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+font-weight:bold;
+}
+
+#yesBtn{
+background:white;
+color:#ff4081;
+}
+
+#noBtn{
+background:#ff1744;
+color:white;
+position:absolute;
+left:60%;
+top:0;
+}
+
+#success{
+display:none;
+font-size:35px;
+margin-top:20px;
+font-weight:bold;
+}
+
+footer{
+margin-top:40px;
+padding-bottom:40px;
+font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="container">
+
+<h1>I'm Sorry Juviii ❤️</h1>
+
+<p class="subtitle">
+Please read this with your beautiful heart ❤️
+</p>
+
+<h2 style="margin-top:40px;">
+✨ Our Beautiful Memories ✨
+</h2>
+
+<div class="memory-card">
+<h3>First Conversation 1st May ❤️</h3>
+<p>
+The day everything started and my heart found its favorite person.
+</p>
+</div>
+
+<div class="memory-card">
+<h3>Every Call which you made to me ❤️</h3>
+<p>
+The memories I cherish more than words can explain.
+</p>
+</div>
+
+<div class="letter">
+<p>
+My Love,
+
+I know I made mistakes and hurt your feelings.
+
+I am truly sorry from the bottom of my heart.
+
+You mean so much to me and I never wanted to make you sad.
+
+Every smile, every conversation and every moment with you is special to me.
+
+Please forgive me and give me one more chance to make things right.
+
+❤️ Forever Yours ❤️
+</p>
+</div>
+
+<div class="buttons">
+<button id="yesBtn">YES ❤️</button>
+<button id="noBtn">NO 😭</button>
+</div>
+
+<div id="success">
+🥰 Thank You For Forgiving Me ❤️
+</div>
+
+<footer>
+Made With Love ❤️ Just For You
+</footer>
+
+</div>
+
+<script>
+
+const hearts=document.getElementById("hearts");
+
+for(let i=0;i<50;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"%";
+heart.style.animationDuration=(Math.random()*5+5)+"s";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+
+hearts.appendChild(heart);
+}
+
+const noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+let x=Math.random()*(window.innerWidth-120);
+let y=Math.random()*120;
+
+noBtn.style.left=x+"px";
+noBtn.style.top=y+"px";
+
+});
+
+document.getElementById("yesBtn").addEventListener("click",()=>{
+
+document.getElementById("success").style.display="block";
+
+});
+</script>
+
+</body>
+</html>
